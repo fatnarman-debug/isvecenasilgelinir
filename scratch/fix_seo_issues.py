@@ -131,6 +131,7 @@ def get_priority(url):
 
 # Date map for known posts (don't backdate new ones)
 DATE_MAP = {
+    f"{BASE_URL}/blog/isvec-centerpartiet-hukumet-krizi-2026-bolunme-riski/": "2026-11-29",
     f"{BASE_URL}/blog/isvec-secmen-davranisi-2026-indikator-opinion-anketi/": "2026-11-28",
     f"{BASE_URL}/blog/isvec-siyasetinde-merkez-partisi-sd-isbirligi-krizi-2026/": "2026-11-27",
     f"{BASE_URL}/blog/isvec-merkez-parti-bolunme-kristersson-hukumeti/": "2026-11-26",
