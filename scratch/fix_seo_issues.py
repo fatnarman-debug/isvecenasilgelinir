@@ -131,6 +131,7 @@ def get_priority(url):
 
 # Date map for known posts (don't backdate new ones)
 DATE_MAP = {
+    f"{BASE_URL}/blog/for-suringaskassan-2026-parental-leave-statistics-by-profession/": "2026-12-07",
     f"{BASE_URL}/blog/isvec-mesleklere-gore-ebeveyn-izni-istatistikleri-2026/": "2026-12-06",
     f"{BASE_URL}/blog/isvecte-mesleklere-gore-epesef-ebeveyn-izni-dagilimi-2026/": "2026-12-05",
     f"{BASE_URL}/blog/isvecte-ebeveyn-izni-ve-meslek-gruplari-istatistikleri-2026/": "2026-12-04",
